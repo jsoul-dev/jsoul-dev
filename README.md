@@ -1,7 +1,7 @@
 <div align="center">
 
   <picture>
-    <img src="assets/bleach.svg" alt="Bleach" />
+    <img src="assets/bleach-v2.svg" alt="Bleach" />
   </picture>
 
   <!--
